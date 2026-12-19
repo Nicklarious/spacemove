@@ -1,0 +1,4 @@
+# Copy to ~/Library/Application Support/SpaceMove/keep-names.txt
+# One file or folder name per line. Those Downloads names are not moved.
+# Photos Library.photoslibrary
+# homework.docx
